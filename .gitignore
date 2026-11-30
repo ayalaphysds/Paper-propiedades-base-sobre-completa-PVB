@@ -8,3 +8,7 @@ __pycache__/
 
 # Stray TeX fallback log
 texput.log
+
+# Internal workflow logs & third-party reference PDFs
+.agents/
+**/References/*.pdf

@@ -70,10 +70,7 @@ Paper-propiedades-base-sobre-completa-PVB/
 ├── latex-length-check/               # Legacy Optica length-check template files from early drafts (v1-v5)
 ├── latex-supplemental-document/      # Legacy Optica supplemental-document template files from early drafts
 ├── latex-universal-template/         # Legacy Optica journal template files from early drafts
-├── .agents/                          # Internal workflow and milestone audit logs from early iterations
-├── PROJECT.md                        # Historical milestone architecture notes (from v3)
-├── TEST_INFRA.md, TEST_READY.md      # Historical automated test-suite documentation
-├── .gitignore                        # Excludes local reference cache (Codex Máxima/), __pycache__/, and TeX temp logs
+├── .gitignore                        # Excludes local reference caches, internal logs, __pycache__/, and TeX temp logs
 ├── LICENSE                           # MIT License
 └── README.md                         # This project overview, progress summary, and reproduction guide
 ```
